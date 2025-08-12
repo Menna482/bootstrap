@@ -1,0 +1,116 @@
+a{
+   text-decoration: none;
+   color:white;
+}
+li{
+   font-weight: 600;
+}
+
+.naav{
+   /* background-clip: text; */
+   background-color: transparent !important;
+   margin: 0px 2%;
+}
+.firstPage{
+   background-color: #FDF2E9;
+   /* height: 100vh; */
+}
+.navimg{
+width:20%;
+}
+.btn2{
+   background-color: white;
+   border:5px solid white;
+   /* transition: all ; */
+}
+.btn1{
+   border:5px solid #E67E22 !important;
+   background-color: #E67E22 !important;
+}
+.btn2:hover{
+   background-color: transparent;
+     border:5px solid white;
+}
+.child2 img{
+   width: 80%;
+   height: 100%;
+}
+.peoples img{
+   width: 15%;
+}
+.img2{
+   z-index: 2;
+   left:-5%;
+}
+.img3{
+   z-index: 3;
+   left:-10%;
+}
+.img4{
+   z-index: 4;
+   left:-15%;
+}
+.img5{
+   z-index: 5;
+   left:-20%;
+}
+.img6{
+   z-index: 5;
+   left:-25%;
+}
+body{
+   font-family:  "Rubik";
+   font-weight: 400;
+}
+ p{
+   color:#7F7F7F;
+   font-size: 20px;
+ }
+ .secondpage img{
+   width:100%;
+ }
+ .secondpage h5{
+   color:#E67E22;
+ }
+ .div2 img{
+   width:40%;
+ }
+ .layer1{
+   width:50%;
+   background-color: #e67d222d;
+   height: 50%;
+   border-radius: 50%;
+   top:50%;
+   left:50%;
+   position: absolute;
+ transform: translate(-50%, -50%);
+ z-index: -1;
+ }
+ .layer2{
+   width:65%;
+   background-color: #e67d2225;
+   height: 65%;
+   border-radius: 50%;
+   top:50%;
+   left:50%;
+   position: absolute;
+ transform: translate(-50%, -50%);
+ z-index: -2;
+ }
+ .div2{
+   
+ }
+ .text img{
+   filter: grayscale(2000%);   
+ }
+ .icon{
+   color:#E67E22;
+ }
+ .cont{
+   left:15%;
+ }
+ .recipe{
+   box-shadow:0 10px 30px rgba(0, 0, 0, .1);
+   border: 1px solid white;
+   border-radius: 15px;
+ }
